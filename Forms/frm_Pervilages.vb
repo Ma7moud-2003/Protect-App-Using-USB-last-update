@@ -55,7 +55,7 @@ Public Class frm_Pervilages
            ,[Quantity Loand]
            ,[Reagent Registration]
            ,[Dashboard Designer]
-           ,[Descreption]
+           ,[Description]
            ,[Lot To Lot Verfication]
            ,[MSDS]
            ,[Web 1]
@@ -75,7 +75,7 @@ Public Class frm_Pervilages
            ,[Themes]
            ,[Configure Database icon]
            ,[Invoice]
-           ,[Customers-Suppliers]) values(@USB_Serial,@Barcode,@QR,@Borrow,@Item,@E,@Elecrtonic,@Expiry,@ItemReceive,@UserRegister,@LotVerification,@SearchLot,@VerifyNow,@LotTrack,@QuantityReceive,@TrackingAllQuantityUsed,@QuantityLoand,@ReagentRegistration,@DashboardDesigner,@Descreption,@Lot2,@MSDS,@Web,@Back,@Rest,@tq,@Cr_db,@Co_db,@Receiving,@Sending,@Qs,@MS_rep,@dd,@Leaflets,@rw,@Tm,@Themes,@Co_d_i,@Invoice,@cs)", con)
+           ,[Customers-Suppliers]) values(@USB_Serial,@Barcode,@QR,@Borrow,@Item,@E,@Elecrtonic,@Expiry,@ItemReceive,@UserRegister,@LotVerification,@SearchLot,@VerifyNow,@LotTrack,@QuantityReceive,@TrackingAllQuantityUsed,@QuantityLoand,@ReagentRegistration,@DashboardDesigner,@Description,@Lot2,@MSDS,@Web,@Back,@Rest,@tq,@Cr_db,@Co_db,@Receiving,@Sending,@Qs,@MS_rep,@dd,@Leaflets,@rw,@Tm,@Themes,@Co_d_i,@Invoice,@cs)", con)
 
         command.Parameters.Add("@USB_Serial", SqlDbType.NVarChar).Value = lbl_usb.Text
         command.Parameters.Add("@Barcode", SqlDbType.Bit).Value = clb.GetItemCheckState(0)
@@ -96,7 +96,7 @@ Public Class frm_Pervilages
         command.Parameters.Add("@QuantityLoand", SqlDbType.Bit).Value = clb.GetItemCheckState(15)
         command.Parameters.Add("@ReagentRegistration", SqlDbType.Bit).Value = clb.GetItemCheckState(16)
         command.Parameters.Add("@DashboardDesigner", SqlDbType.Bit).Value = clb.GetItemCheckState(17)
-        command.Parameters.Add("@Descreption", SqlDbType.Bit).Value = clb.GetItemCheckState(18)
+        command.Parameters.Add("@Description", SqlDbType.Bit).Value = clb.GetItemCheckState(18)
         command.Parameters.Add("@Lot2", SqlDbType.Bit).Value = clb.GetItemCheckState(19)
         command.Parameters.Add("@MSDS", SqlDbType.Bit).Value = clb.GetItemCheckState(20)
         command.Parameters.Add("@Web", SqlDbType.Bit).Value = clb.GetItemCheckState(21)

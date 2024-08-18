@@ -22,6 +22,7 @@ Partial Class frm_USB
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(frm_USB))
         Me.Panel1 = New System.Windows.Forms.Panel()
         Me.Panel3 = New System.Windows.Forms.Panel()
         Me.PanelControl1 = New DevExpress.XtraEditors.PanelControl()
@@ -46,8 +47,9 @@ Partial Class frm_USB
         Me.Panel1.Controls.Add(Me.Panel2)
         Me.Panel1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Panel1.Location = New System.Drawing.Point(0, 0)
+        Me.Panel1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Panel1.Name = "Panel1"
-        Me.Panel1.Size = New System.Drawing.Size(1618, 324)
+        Me.Panel1.Size = New System.Drawing.Size(1203, 263)
         Me.Panel1.TabIndex = 0
         '
         'Panel3
@@ -55,8 +57,9 @@ Partial Class frm_USB
         Me.Panel3.Controls.Add(Me.PanelControl1)
         Me.Panel3.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Panel3.Location = New System.Drawing.Point(0, 0)
+        Me.Panel3.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Panel3.Name = "Panel3"
-        Me.Panel3.Size = New System.Drawing.Size(1618, 93)
+        Me.Panel3.Size = New System.Drawing.Size(1203, 75)
         Me.Panel3.TabIndex = 1
         '
         'PanelControl1
@@ -64,8 +67,9 @@ Partial Class frm_USB
         Me.PanelControl1.Controls.Add(Me.GroupBox2)
         Me.PanelControl1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.PanelControl1.Location = New System.Drawing.Point(0, 0)
+        Me.PanelControl1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.PanelControl1.Name = "PanelControl1"
-        Me.PanelControl1.Size = New System.Drawing.Size(1618, 93)
+        Me.PanelControl1.Size = New System.Drawing.Size(1203, 75)
         Me.PanelControl1.TabIndex = 9
         '
         'GroupBox2
@@ -74,9 +78,11 @@ Partial Class frm_USB
         Me.GroupBox2.Controls.Add(Me.btn_close)
         Me.GroupBox2.Controls.Add(Me.btn_delete)
         Me.GroupBox2.Dock = System.Windows.Forms.DockStyle.Bottom
-        Me.GroupBox2.Location = New System.Drawing.Point(2, 12)
+        Me.GroupBox2.Location = New System.Drawing.Point(2, 9)
+        Me.GroupBox2.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.GroupBox2.Name = "GroupBox2"
-        Me.GroupBox2.Size = New System.Drawing.Size(1614, 79)
+        Me.GroupBox2.Padding = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.GroupBox2.Size = New System.Drawing.Size(1199, 64)
         Me.GroupBox2.TabIndex = 10
         Me.GroupBox2.TabStop = False
         Me.GroupBox2.Text = "Controlls"
@@ -84,9 +90,10 @@ Partial Class frm_USB
         'lbl_usb
         '
         Me.lbl_usb.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!)
-        Me.lbl_usb.Location = New System.Drawing.Point(6, 30)
+        Me.lbl_usb.Location = New System.Drawing.Point(4, 24)
+        Me.lbl_usb.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lbl_usb.Name = "lbl_usb"
-        Me.lbl_usb.Size = New System.Drawing.Size(323, 35)
+        Me.lbl_usb.Size = New System.Drawing.Size(242, 28)
         Me.lbl_usb.TabIndex = 6
         Me.lbl_usb.Text = "USB Serial"
         Me.lbl_usb.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
@@ -95,9 +102,10 @@ Partial Class frm_USB
         '
         Me.btn_close.Dock = System.Windows.Forms.DockStyle.Right
         Me.btn_close.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!)
-        Me.btn_close.Location = New System.Drawing.Point(1375, 19)
+        Me.btn_close.Location = New System.Drawing.Point(1021, 16)
+        Me.btn_close.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.btn_close.Name = "btn_close"
-        Me.btn_close.Size = New System.Drawing.Size(118, 57)
+        Me.btn_close.Size = New System.Drawing.Size(88, 46)
         Me.btn_close.TabIndex = 4
         Me.btn_close.Text = "Close"
         Me.btn_close.UseVisualStyleBackColor = True
@@ -106,9 +114,10 @@ Partial Class frm_USB
         '
         Me.btn_delete.Dock = System.Windows.Forms.DockStyle.Right
         Me.btn_delete.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!)
-        Me.btn_delete.Location = New System.Drawing.Point(1493, 19)
+        Me.btn_delete.Location = New System.Drawing.Point(1109, 16)
+        Me.btn_delete.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.btn_delete.Name = "btn_delete"
-        Me.btn_delete.Size = New System.Drawing.Size(118, 57)
+        Me.btn_delete.Size = New System.Drawing.Size(88, 46)
         Me.btn_delete.TabIndex = 5
         Me.btn_delete.Text = "Delete"
         Me.btn_delete.UseVisualStyleBackColor = True
@@ -117,9 +126,10 @@ Partial Class frm_USB
         '
         Me.Panel2.Controls.Add(Me.dgv)
         Me.Panel2.Dock = System.Windows.Forms.DockStyle.Bottom
-        Me.Panel2.Location = New System.Drawing.Point(0, 93)
+        Me.Panel2.Location = New System.Drawing.Point(0, 75)
+        Me.Panel2.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Panel2.Name = "Panel2"
-        Me.Panel2.Size = New System.Drawing.Size(1618, 231)
+        Me.Panel2.Size = New System.Drawing.Size(1203, 188)
         Me.Panel2.TabIndex = 0
         '
         'dgv
@@ -129,22 +139,27 @@ Partial Class frm_USB
         Me.dgv.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
         Me.dgv.Dock = System.Windows.Forms.DockStyle.Fill
         Me.dgv.Location = New System.Drawing.Point(0, 0)
+        Me.dgv.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.dgv.Name = "dgv"
         Me.dgv.ReadOnly = True
         Me.dgv.RowHeadersWidth = 51
         Me.dgv.RowTemplate.Height = 24
         Me.dgv.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
-        Me.dgv.Size = New System.Drawing.Size(1618, 231)
+        Me.dgv.Size = New System.Drawing.Size(1203, 188)
         Me.dgv.TabIndex = 0
         '
         'frm_USB
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1618, 324)
+        Me.ClientSize = New System.Drawing.Size(1203, 263)
         Me.Controls.Add(Me.Panel1)
+        Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
+        Me.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.MaximizeBox = False
+        Me.MaximumSize = New System.Drawing.Size(1219, 302)
         Me.MinimizeBox = False
+        Me.MinimumSize = New System.Drawing.Size(1219, 302)
         Me.Name = "frm_USB"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "USB"
