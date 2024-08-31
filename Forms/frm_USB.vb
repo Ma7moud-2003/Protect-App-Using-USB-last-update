@@ -7,7 +7,7 @@ Public Class frm_USB
 
     Private Sub frm_USB_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Tech_Functions.FillDataGrid(dgv, "Select * From v_perv", con)
-
+        btn_allusb.Visible = False
     End Sub
 
     Private Sub dgv_SelectionChanged(sender As Object, e As EventArgs) Handles dgv.SelectionChanged
@@ -64,5 +64,13 @@ Public Class frm_USB
 
     Private Sub btn_close_Click(sender As Object, e As EventArgs) Handles btn_close.Click
         Me.Close()
+    End Sub
+
+    Private Sub btn_allusb_Click(sender As Object, e As EventArgs) Handles btn_allusb.Click
+        frm_allusb.ShowDialog()
+    End Sub
+
+    Private Sub ts_admin_Click(sender As Object, e As EventArgs) Handles ts_admin.Click
+        frm_admin.ShowDialog()
     End Sub
 End Class
