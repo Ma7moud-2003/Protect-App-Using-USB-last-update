@@ -3,6 +3,7 @@ Imports System.Management
 Imports System.Net.Security
 Imports System.Security.Policy
 Imports System.Text
+Imports DevExpress.XtraEditors
 
 Module mdl_verify
 
@@ -37,13 +38,19 @@ Module mdl_verify
     End Function
 
     Function gen_code(txt_code As TextBox)
-        Dim no As Double
-        Dim random As New Random()
-        Dim n As Integer = random.[Next](0, 2000000000)
+        If txt_code.Text = "" Then
+            XtraMessageBox.Show("Please Connect A IDE Of Type Hard-Drives Or Type USB", "Error")
+            Exit Function
+        Else
+            Dim no As Double
+            Dim random As New Random()
+            Dim n As Integer = random.[Next](0, 2000000000)
 
-        no += n.ToString("D8") * (22 / Math.Log(22272202))
+            no += n.ToString("D8") * (22 / Math.Log(1980))
 
-        txt_code.Text = Math.Round(no)
+            txt_code.Text = Math.Round(no)
+        End If
+
     End Function
 End Module
 
