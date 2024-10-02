@@ -49,6 +49,7 @@ Partial Class frm_admin
         Me.txt_pass.Size = New System.Drawing.Size(199, 30)
         Me.txt_pass.TabIndex = 0
         Me.txt_pass.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txt_pass.UseSystemPasswordChar = True
         '
         'lbl_pass
         '

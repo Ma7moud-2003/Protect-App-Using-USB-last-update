@@ -33,8 +33,9 @@ Public Class frm_USB
     End Sub
 
     Private Sub btn_delete_Click(sender As Object, e As EventArgs) Handles btn_delete.Click
-        If lbl_usb.Text = Nothing Then
-            MessageBox.Show("Please Select A USB To Delete")
+        If lbl_usb.Text = Nothing & btn_allusb.Visible = False Then
+            MessageBox.Show("Please Select A USB To Delete Or Enable The Admin Mode")
+            Exit Sub
 
         Else
             'Delete Record
