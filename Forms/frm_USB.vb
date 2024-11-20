@@ -33,7 +33,7 @@ Public Class frm_USB
     End Sub
 
     Private Sub btn_delete_Click(sender As Object, e As EventArgs) Handles btn_delete.Click
-        If lbl_usb.Text = Nothing & btn_allusb.Visible = False Then
+        If lbl_usb.Text = Nothing Or btn_allusb.Visible = False Then
             MessageBox.Show("Please Select A USB To Delete Or Enable The Admin Mode")
             Exit Sub
 
@@ -73,5 +73,9 @@ Public Class frm_USB
 
     Private Sub ts_admin_Click(sender As Object, e As EventArgs) Handles ts_admin.Click
         frm_admin.ShowDialog()
+    End Sub
+
+    Private Sub btn_create_db_Click(sender As Object, e As EventArgs) Handles btn_create_db.Click
+        frm_createdb.ShowDialog()
     End Sub
 End Class

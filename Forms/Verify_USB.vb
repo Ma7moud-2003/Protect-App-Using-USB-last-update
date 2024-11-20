@@ -14,7 +14,14 @@ Public Class Verify_USB
 
     Private Sub lbl_gen_code_LinkClicked(sender As Object, e As LinkLabelLinkClickedEventArgs) Handles lbl_gen_code.LinkClicked
         If txt_code.Text = Nothing Then
-            mdl_verify.gen_code(txt_code)
+            'mdl_verify.gen_code(txt_code, txt_usb_serial)
+
+            Dim plaintext As String = txt_usb_serial.Text
+            Dim shift As Integer = 22
+
+            Dim enc As String = mdl_enc_dec.Encrypt(plaintext, shift)
+
+            txt_code.Text = enc
         End If
 
     End Sub
@@ -92,4 +99,5 @@ Public Class Verify_USB
     Private Sub btn_usb_Click(sender As Object, e As EventArgs) Handles btn_usb.Click
         frm_USB.ShowDialog()
     End Sub
+
 End Class

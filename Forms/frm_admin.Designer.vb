@@ -46,10 +46,10 @@ Partial Class frm_admin
         Me.txt_pass.Margin = New System.Windows.Forms.Padding(2)
         Me.txt_pass.Multiline = True
         Me.txt_pass.Name = "txt_pass"
+        Me.txt_pass.PasswordChar = Global.Microsoft.VisualBasic.ChrW(42)
         Me.txt_pass.Size = New System.Drawing.Size(199, 30)
         Me.txt_pass.TabIndex = 0
         Me.txt_pass.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
-        Me.txt_pass.UseSystemPasswordChar = True
         '
         'lbl_pass
         '

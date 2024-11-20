@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Verify_USB
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,9 +20,8 @@ Partial Class Verify_USB
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.components = New System.ComponentModel.Container()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Verify_USB))
         Me.Panel1 = New System.Windows.Forms.Panel()
         Me.btn_usb = New System.Windows.Forms.Button()
@@ -38,7 +37,6 @@ Partial Class Verify_USB
         Me.txt_usb_serial = New System.Windows.Forms.TextBox()
         Me.lbl_code = New System.Windows.Forms.Label()
         Me.lbl_usb = New System.Windows.Forms.Label()
-        Me.Timer1 = New System.Windows.Forms.Timer(Me.components)
         Me.Panel1.SuspendLayout()
         Me.GroupBox1.SuspendLayout()
         Me.SuspendLayout()
@@ -55,7 +53,7 @@ Partial Class Verify_USB
         Me.Panel1.Controls.Add(Me.lbl_usb)
         Me.Panel1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Panel1.Location = New System.Drawing.Point(0, 0)
-        Me.Panel1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.Panel1.Margin = New System.Windows.Forms.Padding(2)
         Me.Panel1.Name = "Panel1"
         Me.Panel1.Size = New System.Drawing.Size(566, 245)
         Me.Panel1.TabIndex = 0
@@ -64,7 +62,7 @@ Partial Class Verify_USB
         '
         Me.btn_usb.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!)
         Me.btn_usb.Location = New System.Drawing.Point(430, 130)
-        Me.btn_usb.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.btn_usb.Margin = New System.Windows.Forms.Padding(2)
         Me.btn_usb.Name = "btn_usb"
         Me.btn_usb.Size = New System.Drawing.Size(88, 30)
         Me.btn_usb.TabIndex = 8
@@ -80,9 +78,9 @@ Partial Class Verify_USB
         Me.GroupBox1.Controls.Add(Me.btn_reset)
         Me.GroupBox1.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.GroupBox1.Location = New System.Drawing.Point(0, 182)
-        Me.GroupBox1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.GroupBox1.Margin = New System.Windows.Forms.Padding(2)
         Me.GroupBox1.Name = "GroupBox1"
-        Me.GroupBox1.Padding = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.GroupBox1.Padding = New System.Windows.Forms.Padding(2)
         Me.GroupBox1.Size = New System.Drawing.Size(566, 63)
         Me.GroupBox1.TabIndex = 7
         Me.GroupBox1.TabStop = False
@@ -92,7 +90,7 @@ Partial Class Verify_USB
         '
         Me.btn_com_info.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!)
         Me.btn_com_info.Location = New System.Drawing.Point(124, 23)
-        Me.btn_com_info.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.btn_com_info.Margin = New System.Windows.Forms.Padding(2)
         Me.btn_com_info.Name = "btn_com_info"
         Me.btn_com_info.Size = New System.Drawing.Size(116, 30)
         Me.btn_com_info.TabIndex = 7
@@ -103,7 +101,7 @@ Partial Class Verify_USB
         '
         Me.btn_save.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!)
         Me.btn_save.Location = New System.Drawing.Point(462, 23)
-        Me.btn_save.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.btn_save.Margin = New System.Windows.Forms.Padding(2)
         Me.btn_save.Name = "btn_save"
         Me.btn_save.Size = New System.Drawing.Size(88, 30)
         Me.btn_save.TabIndex = 3
@@ -114,7 +112,7 @@ Partial Class Verify_USB
         '
         Me.btn_end.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!)
         Me.btn_end.Location = New System.Drawing.Point(2, 23)
-        Me.btn_end.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.btn_end.Margin = New System.Windows.Forms.Padding(2)
         Me.btn_end.Name = "btn_end"
         Me.btn_end.Size = New System.Drawing.Size(112, 30)
         Me.btn_end.TabIndex = 6
@@ -125,7 +123,7 @@ Partial Class Verify_USB
         '
         Me.btn_perv.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!)
         Me.btn_perv.Location = New System.Drawing.Point(252, 23)
-        Me.btn_perv.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.btn_perv.Margin = New System.Windows.Forms.Padding(2)
         Me.btn_perv.Name = "btn_perv"
         Me.btn_perv.Size = New System.Drawing.Size(99, 30)
         Me.btn_perv.TabIndex = 1
@@ -136,7 +134,7 @@ Partial Class Verify_USB
         '
         Me.btn_reset.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!)
         Me.btn_reset.Location = New System.Drawing.Point(362, 23)
-        Me.btn_reset.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.btn_reset.Margin = New System.Windows.Forms.Padding(2)
         Me.btn_reset.Name = "btn_reset"
         Me.btn_reset.Size = New System.Drawing.Size(88, 30)
         Me.btn_reset.TabIndex = 2
@@ -159,7 +157,7 @@ Partial Class Verify_USB
         '
         Me.btn_ref.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!)
         Me.btn_ref.Location = New System.Drawing.Point(426, 44)
-        Me.btn_ref.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.btn_ref.Margin = New System.Windows.Forms.Padding(2)
         Me.btn_ref.Name = "btn_ref"
         Me.btn_ref.Size = New System.Drawing.Size(88, 30)
         Me.btn_ref.TabIndex = 0
@@ -170,7 +168,7 @@ Partial Class Verify_USB
         '
         Me.txt_code.Font = New System.Drawing.Font("Microsoft Sans Serif", 14.0!)
         Me.txt_code.Location = New System.Drawing.Point(161, 122)
-        Me.txt_code.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.txt_code.Margin = New System.Windows.Forms.Padding(2)
         Me.txt_code.Multiline = True
         Me.txt_code.Name = "txt_code"
         Me.txt_code.Size = New System.Drawing.Size(261, 39)
@@ -181,7 +179,7 @@ Partial Class Verify_USB
         '
         Me.txt_usb_serial.Font = New System.Drawing.Font("Microsoft Sans Serif", 14.0!)
         Me.txt_usb_serial.Location = New System.Drawing.Point(161, 41)
-        Me.txt_usb_serial.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.txt_usb_serial.Margin = New System.Windows.Forms.Padding(2)
         Me.txt_usb_serial.Multiline = True
         Me.txt_usb_serial.Name = "txt_usb_serial"
         Me.txt_usb_serial.Size = New System.Drawing.Size(261, 39)
@@ -217,7 +215,7 @@ Partial Class Verify_USB
         Me.ClientSize = New System.Drawing.Size(566, 245)
         Me.Controls.Add(Me.Panel1)
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
-        Me.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.Margin = New System.Windows.Forms.Padding(2)
         Me.MaximizeBox = False
         Me.MaximumSize = New System.Drawing.Size(582, 284)
         Me.MinimizeBox = False
@@ -240,7 +238,6 @@ Partial Class Verify_USB
     Friend WithEvents btn_reset As Button
     Friend WithEvents btn_save As Button
     Friend WithEvents btn_perv As Button
-    Friend WithEvents Timer1 As Timer
     Friend WithEvents btn_ref As Button
     Friend WithEvents lbl_gen_code As LinkLabel
     Friend WithEvents btn_end As Button

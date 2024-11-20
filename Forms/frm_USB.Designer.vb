@@ -36,6 +36,7 @@ Partial Class frm_USB
         Me.dgv = New System.Windows.Forms.DataGridView()
         Me.ContextMenuStrip1 = New System.Windows.Forms.ContextMenuStrip(Me.components)
         Me.ts_admin = New System.Windows.Forms.ToolStripMenuItem()
+        Me.btn_create_db = New System.Windows.Forms.Button()
         Me.Panel1.SuspendLayout()
         Me.Panel3.SuspendLayout()
         CType(Me.PanelControl1, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -79,6 +80,7 @@ Partial Class frm_USB
         '
         'GroupBox2
         '
+        Me.GroupBox2.Controls.Add(Me.btn_create_db)
         Me.GroupBox2.Controls.Add(Me.btn_allusb)
         Me.GroupBox2.Controls.Add(Me.lbl_usb)
         Me.GroupBox2.Controls.Add(Me.btn_close)
@@ -182,6 +184,19 @@ Partial Class frm_USB
         Me.ts_admin.Text = "Admin Mode"
         Me.ts_admin.TextDirection = System.Windows.Forms.ToolStripTextDirection.Horizontal
         '
+        'btn_create_db
+        '
+        Me.btn_create_db.Dock = System.Windows.Forms.DockStyle.Right
+        Me.btn_create_db.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!)
+        Me.btn_create_db.ForeColor = System.Drawing.Color.Black
+        Me.btn_create_db.Location = New System.Drawing.Point(790, 16)
+        Me.btn_create_db.Margin = New System.Windows.Forms.Padding(2)
+        Me.btn_create_db.Name = "btn_create_db"
+        Me.btn_create_db.Size = New System.Drawing.Size(143, 46)
+        Me.btn_create_db.TabIndex = 8
+        Me.btn_create_db.Text = "Create Database"
+        Me.btn_create_db.UseVisualStyleBackColor = True
+        '
         'frm_USB
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -226,4 +241,5 @@ Partial Class frm_USB
     Friend WithEvents btn_allusb As Button
     Friend WithEvents ContextMenuStrip1 As ContextMenuStrip
     Friend WithEvents ts_admin As ToolStripMenuItem
+    Friend WithEvents btn_create_db As Button
 End Class

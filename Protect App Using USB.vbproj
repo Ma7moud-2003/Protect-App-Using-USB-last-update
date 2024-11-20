@@ -69,13 +69,20 @@
     <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="DevExpress.BonusSkins.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
     <Reference Include="DevExpress.Data.Desktop.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
     <Reference Include="DevExpress.Data.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Dialogs.v23.2.Core, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
     <Reference Include="DevExpress.Drawing.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
     <Reference Include="DevExpress.Printing.v23.2.Core, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
     <Reference Include="DevExpress.Utils.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraDialogs.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
     <Reference Include="DevExpress.XtraEditors.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
     <Reference Include="DevExpress.XtraGrid.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraTreeList.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraWizard.v23.2, Version=23.2.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
     <Reference Include="PresentationCore" />
     <Reference Include="System" />
     <Reference Include="System.ComponentModel.DataAnnotations" />
@@ -110,6 +117,36 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Forms\DataBase Manager\Create_DB\frm_createdb.Designer.vb">
+      <DependentUpon>frm_createdb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\Create_DB\frm_createdb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\DB\frm_db.Designer.vb">
+      <DependentUpon>frm_db.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\DB\frm_db.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\DB_Config\frm_dbconfig.Designer.vb">
+      <DependentUpon>frm_dbconfig.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\DB_Config\frm_dbconfig.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\frm_editdb.Designer.vb">
+      <DependentUpon>frm_editdb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\frm_editdb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\New_ver\frm_new_ver.Designer.vb">
+      <DependentUpon>frm_new_ver.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DataBase Manager\New_ver\frm_new_ver.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Forms\frm_admin.Designer.vb">
       <DependentUpon>frm_admin.vb</DependentUpon>
     </Compile>
@@ -140,6 +177,12 @@
     <Compile Include="Forms\frm_USB.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Forms\Splash Screen\SplashScreen.Designer.vb">
+      <DependentUpon>SplashScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Splash Screen\SplashScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Forms\Verify_USB.vb">
       <SubType>Form</SubType>
     </Compile>
@@ -147,8 +190,11 @@
       <DependentUpon>Verify_USB.vb</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Modules\mdl_enc_dec.vb" />
+    <Compile Include="Modules\mdl_server.vb" />
     <Compile Include="Modules\mdl_sql.vb" />
     <Compile Include="Modules\mdl_verify.vb" />
+    <Compile Include="Modules\Server.vb" />
     <Compile Include="Modules\Tech_Functions.vb" />
     <Compile Include="My Project\AssemblyInfo.vb" />
     <Compile Include="My Project\Application.Designer.vb">
@@ -168,6 +214,22 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Forms\DataBase Manager\Create_DB\frm_createdb.resx">
+      <DependentUpon>frm_createdb.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DataBase Manager\DB\frm_db.resx">
+      <DependentUpon>frm_db.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DataBase Manager\DB_Config\frm_dbconfig.resx">
+      <DependentUpon>frm_dbconfig.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DataBase Manager\frm_editdb.resx">
+      <DependentUpon>frm_editdb.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DataBase Manager\New_ver\frm_new_ver.resx">
+      <DependentUpon>frm_new_ver.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\frm_admin.resx">
       <DependentUpon>frm_admin.vb</DependentUpon>
     </EmbeddedResource>
@@ -182,6 +244,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\frm_USB.resx">
       <DependentUpon>frm_USB.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Splash Screen\SplashScreen.resx">
+      <DependentUpon>SplashScreen.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Verify_USB.resx">
       <DependentUpon>Verify_USB.vb</DependentUpon>

@@ -3,8 +3,7 @@ Imports MySql.Data.MySqlClient
 
 Module mdl_sql
     Dim cmd As New SqlCommand
-
-    Public con As New SqlConnection("Data Source=.;Initial Catalog=BBC_config;Integrated Security=True;")
+    Public con As New SqlConnection("Data Source=.;Initial Catalog=Protect_USB_config;Integrated Security=True;")
     'Server=myServerAddress;Database=myDataBase;Uid=myUsername;Pwd=myPassword;
     '
 
@@ -25,7 +24,7 @@ Module mdl_sql
     End Function
 
     Function SQL_Command(sql As String) As DataTable
-        con = New SqlConnection("Data Source=.;Initial Catalog=BBC_config;Integrated Security=True;")
+        con = New SqlConnection("Data Source=.;Initial Catalog=Protect_USB_config;Integrated Security=True;")
         cmd = New SqlCommand(sql, con)
         OpenCon()
         cmd.ExecuteNonQuery()
