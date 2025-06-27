@@ -1,0 +1,359 @@
+Previlage Code:
+
+ Sub pervilages()
+     Tech_Functions.get_USB_serial(lbl_usb)
+
+     Tech_Functions.CloseCon()
+
+     Dim dt As New DataTable
+     Dim da As New SqlDataAdapter
+     Dim dr As SqlDataReader
+     Dim cmd As SqlCommand
+     dt.Clear()
+     Tech_Functions.con_db.Close()
+     Tech_Functions.con_db.Open()
+
+     cmd = New SqlCommand("SELECT * FROM v_perv Where USB_Serial = '" & lbl_usb.Text & "' And Account_State= '1'", Tech_Functions.con_db)
+     da = New SqlDataAdapter(cmd)
+     dr = cmd.ExecuteReader
+     dr.Read()
+     If dr.HasRows Then
+         lbl_code.Text = dr("Activation_Code")
+
+         'lbl_tax.Text = dr("Tax_No")
+
+         If dr("Account_State") = True Then
+             lbl_com_activate.Text = "Full copy licensed for " & vbNewLine & "" & dr("Com_Name") & ""
+         Else
+             lbl_com_activate.Text = "Limited trial version"
+         End If
+         If dr("Barcode") = True Then
+             btn_barcode.Visibility = BarItemVisibility.Always
+         Else
+             btn_barcode.Visibility = BarItemVisibility.Never
+         End If
+         If dr("QR") = True Then
+             btn_qr.Visibility = BarItemVisibility.Always
+         Else
+             btn_qr.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Borrow Quantities") = True Then
+             btn_borrowquantity.Visibility = BarItemVisibility.Always
+         Else
+             btn_borrowquantity.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Item Coding") = True Then
+             BarButtonItem12.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem12.Visibility = BarItemVisibility.Never
+         End If
+         If dr("E Verification R") = True Then
+             BarButtonItem11.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem11.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Elecrtonic Verification") = True Then
+             BarButtonItem16.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem16.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Expiry Monitoring") = True Then
+             btn_expirymonitor.Visibility = BarItemVisibility.Always
+         Else
+             btn_expirymonitor.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Item Receive") = True Then
+             btn_receive_items.Visibility = BarItemVisibility.Always
+         Else
+             btn_receive_items.Visibility = BarItemVisibility.Never
+         End If
+         If dr("User Register") = True Then
+             btn_users.Visibility = BarItemVisibility.Always
+         Else
+             btn_users.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Lot Verification") = True Then
+             BarButtonItem10.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem10.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Search Lot") = True Then
+             BarButtonItem1.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem1.Visibility = BarItemVisibility.Never
+         End If
+         'If dr("Verify Now") = true Then
+         '    BarButtonItem10.Visibility = BarItemVisibility.Always
+         'Else
+         '    BarButtonItem10.Visibility = BarItemVisibility.Never
+         'End If
+
+         If dr("Lot Track") = True Then
+             btn_items.Visibility = BarItemVisibility.Always
+         Else
+             btn_items.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Quantity Receive") = True Then
+             btn_quantityreceive.Visibility = BarItemVisibility.Always
+         Else
+             btn_quantityreceive.Visibility = BarItemVisibility.Never
+         End If
+
+         'If dr("Tracking All Quantity Used") = true Then
+         '    BarButtonItem10.Visibility = BarItemVisibility.Always
+         'Else
+         '    BarButtonItem10.Visibility = BarItemVisibility.Never
+         'End If
+
+         If dr("Quantity Loand") = True Then
+             btn_quantityloand.Visibility = BarItemVisibility.Always
+         Else
+             btn_quantityloand.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Reagent Registration") = True Then
+             BarButtonItem6.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem6.Visibility = BarItemVisibility.Never
+         End If
+         If dr("Dashboard Designer") = True Then
+             btn_dash_designer.Visibility = BarItemVisibility.Always
+         Else
+             btn_dash_designer.Visibility = BarItemVisibility.Never
+         End If
+
+
+         If dr("Description") = True Then
+             BarButtonItem11.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem11.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Lot To Lot Verfication") = True Then
+             BarButtonItem10.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem10.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("MSDS") = True Then
+             BarButtonItem13.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem13.Visibility = BarItemVisibility.Never
+         End If
+
+         'If dr("Ref No 1") = true Then
+         '    BarButtonItem18.Visibility = BarItemVisibility.Always
+         'Else
+         '    BarButtonItem18.Visibility = BarItemVisibility.Never
+         'End If
+
+
+         If dr("Backup Database") = True Then
+             btn_backup.Visibility = BarItemVisibility.Always
+         Else
+             btn_backup.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Restore Database") = True Then
+             btn_restore.Visibility = BarItemVisibility.Always
+         Else
+             btn_backup.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Themes") = True Then
+             bar_theme.Visibility = BarItemVisibility.Always
+         Else
+             bar_theme.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Create Database") = True Then
+             btn_createdb.Visibility = BarItemVisibility.Always
+         Else
+             btn_createdb.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Configure Database") = True Then
+             btn_configuredb.Visibility = BarItemVisibility.Always
+         Else
+             btn_configuredb.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Receiving From Other Facility / Company") = True Then
+             btn_quantityloand.Visibility = BarItemVisibility.Always
+         Else
+             btn_quantityloand.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Sending To Other Facility / company") = True Then
+             btn_borrowquantity.Visibility = BarItemVisibility.Always
+         Else
+             btn_borrowquantity.Visibility = BarItemVisibility.Never
+         End If
+
+
+         If dr("Quantitys Statistic") = True Then
+             BarButtonItem4.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem4.Visibility = BarItemVisibility.Never
+         End If
+
+
+         If dr("MSDS report") = True Then
+             BarButtonItem2.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem2.Visibility = BarItemVisibility.Never
+         End If
+
+
+         If dr("Dashboard Details") = True Then
+             btn_dash_details.Visibility = BarItemVisibility.Always
+         Else
+             btn_dash_details.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Leaflets") = True Then
+             BarButtonItem14.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem14.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Reagent Withdrawals") = True Then
+             BarButtonItem7.Visibility = BarItemVisibility.Always
+         Else
+             BarButtonItem7.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Temp Monitoring") = True Then
+             BarSubItem1.Visibility = BarItemVisibility.Always
+         Else
+             BarSubItem1.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Configure Database icon") = True Then
+             bar_configdb.Visibility = BarItemVisibility.Always
+         Else
+             bar_configdb.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Invoice") = True Then
+             bar_invoice.Visibility = BarItemVisibility.Always
+         Else
+             bar_invoice.Visibility = BarItemVisibility.Never
+         End If
+
+         If dr("Customers-Suppliers") = True Then
+             bar_cust.Visibility = BarItemVisibility.Always
+         Else
+             bar_cust.Visibility = BarItemVisibility.Never
+         End If
+     Else
+         trial_ver()
+     End If
+     dr.Close()
+     Tech_Functions.con_db.Close()
+ End Sub
+
+Trail Code:
+
+Sub trial_ver()
+
+    btn_barcode.Visibility = BarItemVisibility.Always
+
+    btn_qr.Visibility = BarItemVisibility.Always
+
+    btn_borrowquantity.Visibility = BarItemVisibility.Always
+
+    BarButtonItem12.Visibility = BarItemVisibility.Always
+
+    BarButtonItem11.Visibility = BarItemVisibility.Always
+
+    BarButtonItem16.Visibility = BarItemVisibility.Always
+
+    btn_receive_items.Visibility = BarItemVisibility.Never
+
+    btn_users.Visibility = BarItemVisibility.Never
+
+    BarButtonItem10.Visibility = BarItemVisibility.Never
+
+    BarButtonItem1.Visibility = BarItemVisibility.Never
+
+    'If dr("Verify Now") = true Then
+    '    BarButtonItem10.Visibility = BarItemVisibility.Always
+    'Else
+    '    BarButtonItem10.Visibility = BarItemVisibility.Never
+    'End If
+
+    btn_items.Visibility = BarItemVisibility.Never
+
+    btn_quantityreceive.Visibility = BarItemVisibility.Never
+
+    'If dr("Tracking All Quantity Used") = true Then
+    '    BarButtonItem10.Visibility = BarItemVisibility.Always
+    'Else
+    '    BarButtonItem10.Visibility = BarItemVisibility.Never
+    'End If
+
+    btn_quantityloand.Visibility = BarItemVisibility.Never
+
+    BarButtonItem6.Visibility = BarItemVisibility.Never
+
+    btn_dash_designer.Visibility = BarItemVisibility.Never
+
+    BarButtonItem11.Visibility = BarItemVisibility.Never
+
+    BarButtonItem10.Visibility = BarItemVisibility.Never
+
+    BarButtonItem13.Visibility = BarItemVisibility.Never
+
+    'If dr("Ref No 1") = true Then
+    '    BarButtonItem18.Visibility = BarItemVisibility.Always
+    'Else
+    '    BarButtonItem18.Visibility = BarItemVisibility.Never
+    'End If
+
+    btn_backup.Visibility = BarItemVisibility.Never
+
+    btn_backup.Visibility = BarItemVisibility.Never
+
+    bar_theme.Visibility = BarItemVisibility.Never
+
+    btn_createdb.Visibility = BarItemVisibility.Never
+
+    btn_configuredb.Visibility = BarItemVisibility.Never
+
+    btn_quantityloand.Visibility = BarItemVisibility.Never
+
+    btn_borrowquantity.Visibility = BarItemVisibility.Never
+
+    BarButtonItem4.Visibility = BarItemVisibility.Never
+
+    BarButtonItem2.Visibility = BarItemVisibility.Never
+
+    btn_dash_details.Visibility = BarItemVisibility.Never
+
+    BarButtonItem14.Visibility = BarItemVisibility.Never
+
+    BarButtonItem7.Visibility = BarItemVisibility.Never
+
+    BarSubItem1.Visibility = BarItemVisibility.Never
+
+    bar_configdb.Visibility = BarItemVisibility.Never
+
+    bar_invoice.Visibility = BarItemVisibility.Never
+
+    bar_cust.Visibility = BarItemVisibility.Never
+
+    lbl_com_activate.Text = "Limited trial version"
+End Sub
+
+Timer Code:
+
+ Private Sub Timer1_Tick(sender As Object, e As EventArgs) Handles Timer1.Tick
+     pervilages()
+ End Sub
+
+Main Code:
+
+ Private Sub frm_main_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+     Timer1.Start()
+ End Sub
+

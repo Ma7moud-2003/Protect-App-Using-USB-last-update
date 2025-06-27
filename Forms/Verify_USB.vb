@@ -4,11 +4,11 @@ Imports mdl_sql
 
 Public Class Verify_USB
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        mdl_verify.get_USB_serial(txt_usb_serial)
+        'mdl_verify.get_USB_serial(txt_usb_serial, cmb_type)
     End Sub
 
     Private Sub btn_ref_Click(sender As Object, e As EventArgs) Handles btn_ref.Click
-        mdl_verify.get_USB_serial(txt_usb_serial)
+        mdl_verify.get_USB_serial(txt_usb_serial, cmb_type)
         txt_code.Clear()
     End Sub
 
@@ -27,7 +27,7 @@ Public Class Verify_USB
     End Sub
 
     Private Sub btn_reset_Click(sender As Object, e As EventArgs) Handles btn_reset.Click
-        mdl_verify.get_USB_serial(txt_usb_serial)
+        mdl_verify.get_USB_serial(txt_usb_serial, cmb_type)
         txt_code.Text = ""
     End Sub
 

@@ -1,38 +1,46 @@
-﻿Imports System.Data.SqlClient
-Imports System.Management
-Imports System.Net.Security
-Imports System.Security.Policy
-Imports System.Text
+﻿Imports System.Management
 Imports DevExpress.XtraEditors
+
 
 Module mdl_verify
 
-    Function get_USB_serial(lbl_usb As TextBox)
+    Function get_USB_serial(lbl_usb As TextBox, cmb As Windows.Forms.ComboBox)
 
         'Please Comment/Stop One Of Them Based On Your Needs & Rebuild The Program
 
         Dim collection As ManagementObjectCollection
 
-        ' If you want to get the serial number of any connected device of type IDE    For HardDrives
+        If cmb.SelectedItem = Nothing Then
+            MsgBox("Error!! Please Choose A Protection Type")
+            Exit Function
+        ElseIf cmb.SelectedItem = "Hard-Drive" Then
 
-        Using id = New ManagementObjectSearcher("Select * From Win32_DiskDrive Where InterfaceType='IDE'")
-            collection = id.Get()
-        End Using
-        For Each device In collection
+            ' If you want to get the serial number of any connected device of type IDE    For HardDrives
 
-            lbl_usb.Text = device.GetPropertyValue("SerialNumber")
-        Next
+            Using id = New ManagementObjectSearcher("Select * From Win32_DiskDrive Where InterfaceType='IDE'")
+                collection = id.Get()
+            End Using
+            For Each device In collection
+
+                lbl_usb.Text = device.GetPropertyValue("SerialNumber")
+            Next
+
+        ElseIf cmb.SelectedItem = "USB" Then
+            ' If you want to get the serial number of any connected device of type IDE    For USB's
+
+            Using id = New ManagementObjectSearcher("Select * From Win32_DiskDrive Where InterfaceType='USB'")
+                collection = id.Get()
+            End Using
+            For Each device In collection
+
+                lbl_usb.Text = device.GetPropertyValue("SerialNumber")
+            Next
+        End If
 
 
-        ' If you want to get the serial number of any connected device of type IDE    For USB's
 
-        'Using id = New ManagementObjectSearcher("Select * From Win32_DiskDrive Where InterfaceType='USB'")
-        '    collection = id.Get()
-        'End Using
-        'For Each device In collection
 
-        '    lbl_usb.Text = device.GetPropertyValue("SerialNumber")
-        'Next
+
 
 
     End Function

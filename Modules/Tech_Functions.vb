@@ -25,8 +25,8 @@ Public Class Tech_Functions
     Public Shared currentversion As String = String.Empty
     Public Shared sqlDT As New DataTable
     Public Shared App_Conn_string As String
-    Private Shared myConn As SqlConnection = New SqlConnection("Server=.; Database =master;Trusted_Connection=True")
-    Public Shared con_db As SqlConnection = New SqlConnection("Server=.; Database =Tech_config;Trusted_Connection=True")
+    Private Shared myConn As SqlConnection = New SqlConnection("Server=.\sqlexpress; Database =master;Trusted_Connection=True")
+    Public Shared con_db As SqlConnection = New SqlConnection("Server=.\sqlexpress; Database =Tech_config;Trusted_Connection=True")
 
     Public Shared Function Sql_Globale_Query(Sql As String) As DataTable
         If con.State = ConnectionState.Closed Then con.Open()

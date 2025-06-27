@@ -88,7 +88,7 @@ Public Class frm_createdb
         '
         ' Server = myServerAddress;Database=myDataBase;User Id=myUsername;Password=myPassword;
 
-        str_connection_config = " Server = " & My.Settings.Server & ";Database=" & My.Settings.DB & ";User Id=" & My.Settings.User & ";Password=" & My.Settings.Pass & ";"
+        str_connection_config = "Server = " & My.Settings.Server & ";Database=" & My.Settings.DB & ";User Id=" & My.Settings.User & ";Password=" & My.Settings.Pass & ";"
         str_connection_newdatabase = " Data Source=" & My.Settings.Server & ";Initial Catalog=" & Trim(txt_dbname.Text) & ";Integrated Security=True"
 
         'End If
@@ -168,6 +168,8 @@ Public Class frm_createdb
         pg_con.AllowNext = False
         pg_db.AllowNext = False
 
+        GroupControl2.Visible = False
+
         txt_dbname.Text = "Tech_Protect_" & Date.Now.Day & "_" & Date.Now.Month & "_" & Date.Now.Year
         btn_server.PerformClick()
 
@@ -221,7 +223,8 @@ Public Class frm_createdb
                 'Tech_Functions.create_db(txt_dbname.Text)
                 'Server.db = txt_dbname.Text
                 'My.Settings.Save()
-                Tech_Functions.con.ConnectionString = "Data Source=.;Integrated Security=True"
+                Tech_Functions.con.ConnectionString = "Data Source=.\sqlexpress;Integrated Security=True"
+                'Tech_Functions.con.ConnectionString = "Server = " & My.Settings.Server & ";Database=" & My.Settings.DB & ";User Id=" & My.Settings.User & ";Password=" & My.Settings.Pass & ";"
                 'Tech_Functions.create_tb(txt_dbname.Text)
 
 
@@ -303,16 +306,19 @@ Public Class frm_createdb
             Tech_Functions.con.ConnectionString = "Data Source=" & My.Settings.Server & ";Initial Catalog=" & txt_dbname.Text & ";User ID=" & My.Settings.User & ";Password=" & My.Settings.Pass & ";Integrated Security=True"
 
             '"Data Source=.;Initial Catalog=" & Trim(txt_dbname.Text) & ";Integrated Security=True"
+            'btn_saveuser.Enabled = True
+            'txt_username.Enabled = True
+            'txt_password.Enabled = True
+            'txt_username.Focus()
 
-
+            pg_db.AllowNext = True
+            WizardControl1.GetNextControl(CompletionWizardPage1, 1)
+            My.Settings.Reset()
         Catch ex As Exception
             MessageBox.Show(ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Information)
             Exit Try
         End Try
-        btn_saveuser.Enabled = True
-        txt_username.Enabled = True
-        txt_password.Enabled = True
-        txt_username.Focus()
+
     End Sub
 
     Private Sub btn_saveuser_Click(sender As Object, e As EventArgs) Handles btn_saveuser.Click
